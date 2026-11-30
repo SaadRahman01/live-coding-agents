@@ -1,23 +1,23 @@
 {
   "Aider-AI/aider": {
     "archived": false,
-    "forks": 5183,
+    "forks": 5202,
     "full_name": "Aider-AI/aider",
     "last_commit": "2026-05-22",
     "license": "Apache-2.0",
     "missing": false,
-    "open_issues": 1993,
-    "stars": 50224
+    "open_issues": 2003,
+    "stars": 50322
   },
   "AntonOsika/gpt-engineer": {
     "archived": true,
-    "forks": 7255,
+    "forks": 7251,
     "full_name": "AntonOsika/gpt-engineer",
     "last_commit": "2024-11-17",
     "license": "MIT",
     "missing": false,
     "open_issues": 70,
-    "stars": 54946
+    "stars": 54931
   },
   "AutoCodeRoverSG/auto-code-rover": {
     "archived": false,
@@ -27,47 +27,47 @@
     "license": "Other",
     "missing": false,
     "open_issues": 25,
-    "stars": 3104
+    "stars": 3107
   },
   "Doriandarko/claude-engineer": {
     "archived": false,
-    "forks": 1161,
+    "forks": 1160,
     "full_name": "Doriandarko/claude-engineer",
     "last_commit": "2024-12-12",
     "license": null,
     "missing": false,
     "open_issues": 48,
-    "stars": 11233
+    "stars": 11235
   },
   "FoundationAgents/MetaGPT": {
     "archived": false,
-    "forks": 9110,
+    "forks": 9134,
     "full_name": "FoundationAgents/MetaGPT",
     "last_commit": "2026-01-21",
     "license": "MIT",
     "missing": false,
-    "open_issues": 165,
-    "stars": 71426
+    "open_issues": 169,
+    "stars": 71528
   },
   "Kilo-Org/kilocode": {
     "archived": false,
-    "forks": 3390,
+    "forks": 3411,
     "full_name": "Kilo-Org/kilocode",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-30",
     "license": "MIT",
     "missing": false,
-    "open_issues": 963,
-    "stars": 28093
+    "open_issues": 1010,
+    "stars": 28165
   },
   "MoonshotAI/kimi-cli": {
     "archived": true,
-    "forks": 1320,
+    "forks": 1318,
     "full_name": "MoonshotAI/kimi-cli",
     "last_commit": "2026-09-22",
     "license": "Apache-2.0",
     "missing": false,
     "open_issues": 792,
-    "stars": 11400
+    "stars": 11391
   },
   "OpenAutoCoder/Agentless": {
     "archived": false,
@@ -77,113 +77,113 @@
     "license": "MIT",
     "missing": false,
     "open_issues": 54,
-    "stars": 2138
+    "stars": 2140
   },
   "OpenBMB/ChatDev": {
     "archived": false,
-    "forks": 4356,
+    "forks": 4364,
     "full_name": "OpenBMB/ChatDev",
     "last_commit": "2026-10-30",
     "license": "Apache-2.0",
     "missing": false,
-    "open_issues": 135,
-    "stars": 34853
+    "open_issues": 142,
+    "stars": 34905
   },
   "OpenHands/OpenHands": {
     "archived": false,
-    "forks": 12599,
+    "forks": 12706,
     "full_name": "OpenHands/OpenHands",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-30",
     "license": "MIT",
     "missing": false,
-    "open_issues": 1281,
-    "stars": 94132
+    "open_issues": 1254,
+    "stars": 94604
   },
   "Pythagora-io/gpt-pilot": {
     "archived": false,
-    "forks": 3448,
+    "forks": 3443,
     "full_name": "Pythagora-io/gpt-pilot",
     "last_commit": "2026-06-12",
     "license": "Other",
     "missing": false,
     "open_issues": 259,
-    "stars": 33639
+    "stars": 33632
   },
   "QwenLM/qwen-code": {
     "archived": false,
-    "forks": 3581,
+    "forks": 3589,
     "full_name": "QwenLM/qwen-code",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-30",
     "license": "Apache-2.0",
     "missing": false,
-    "open_issues": 2543,
-    "stars": 30889
+    "open_issues": 2631,
+    "stars": 31049
   },
   "RooCodeInc/Roo-Code": {
     "archived": true,
-    "forks": 3444,
+    "forks": 3447,
     "full_name": "RooCodeInc/Roo-Code",
     "last_commit": "2026-05-15",
     "license": "Apache-2.0",
     "missing": false,
     "open_issues": 1025,
-    "stars": 24238
+    "stars": 24235
   },
   "SWE-agent/SWE-agent": {
     "archived": false,
-    "forks": 2283,
+    "forks": 2292,
     "full_name": "SWE-agent/SWE-agent",
     "last_commit": "2026-07-16",
     "license": "MIT",
     "missing": false,
-    "open_issues": 221,
-    "stars": 20855
+    "open_issues": 186,
+    "stars": 20896
   },
   "SWE-agent/mini-swe-agent": {
     "archived": false,
-    "forks": 1363,
+    "forks": 1382,
     "full_name": "SWE-agent/mini-swe-agent",
     "last_commit": "2026-09-03",
     "license": "MIT",
     "missing": false,
-    "open_issues": 156,
-    "stars": 9997
+    "open_issues": 159,
+    "stars": 10204
   },
   "TabbyML/tabby": {
     "archived": false,
-    "forks": 1800,
+    "forks": 1801,
     "full_name": "TabbyML/tabby",
     "last_commit": "2026-06-30",
     "license": "Other",
     "missing": false,
-    "open_issues": 356,
-    "stars": 33924
+    "open_issues": 350,
+    "stars": 33945
   },
   "aaif-goose/goose": {
     "archived": false,
-    "forks": 6656,
+    "forks": 6694,
     "full_name": "aaif-goose/goose",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-30",
     "license": "Apache-2.0",
     "missing": false,
-    "open_issues": 500,
-    "stars": 56893
+    "open_issues": 563,
+    "stars": 57158
   },
   "anomalyco/opencode": {
     "archived": false,
-    "forks": 31088,
+    "forks": 31388,
     "full_name": "anomalyco/opencode",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-30",
     "license": "MIT",
     "missing": false,
-    "open_issues": 4031,
-    "stars": 228720
+    "open_issues": 4187,
+    "stars": 230149
   },
   "aorwall/moatless-tools": {
     "archived": false,
     "forks": 61,
     "full_name": "aorwall/moatless-tools",
-    "last_commit": "2025-09-01",
+    "last_commit": "2026-11-28",
     "license": "MIT",
     "missing": false,
     "open_issues": 21,
@@ -191,33 +191,33 @@
   },
   "charmbracelet/crush": {
     "archived": false,
-    "forks": 2393,
+    "forks": 2412,
     "full_name": "charmbracelet/crush",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-30",
     "license": "Other",
     "missing": false,
-    "open_issues": 579,
-    "stars": 29169
+    "open_issues": 591,
+    "stars": 29237
   },
   "cline/cline": {
     "archived": false,
-    "forks": 7950,
+    "forks": 7987,
     "full_name": "cline/cline",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-28",
     "license": "Apache-2.0",
     "missing": false,
-    "open_issues": 1817,
-    "stars": 71842
+    "open_issues": 1835,
+    "stars": 71998
   },
   "continuedev/continue": {
     "archived": false,
-    "forks": 5585,
+    "forks": 5598,
     "full_name": "continuedev/continue",
     "last_commit": "2026-07-21",
     "license": "Apache-2.0",
     "missing": false,
-    "open_issues": 859,
-    "stars": 36540
+    "open_issues": 858,
+    "stars": 36591
   },
   "entropy-research/Devon": {
     "archived": false,
@@ -227,67 +227,67 @@
     "license": "AGPL-3.0",
     "missing": false,
     "open_issues": 26,
-    "stars": 3452
+    "stars": 3450
   },
   "google-gemini/gemini-cli": {
     "archived": false,
-    "forks": 14981,
+    "forks": 15045,
     "full_name": "google-gemini/gemini-cli",
-    "last_commit": "2026-11-20",
+    "last_commit": "2026-11-25",
     "license": "Apache-2.0",
     "missing": false,
-    "open_issues": 731,
-    "stars": 109016
+    "open_issues": 784,
+    "stars": 109417
   },
   "gptme/gptme": {
     "archived": false,
-    "forks": 483,
+    "forks": 489,
     "full_name": "gptme/gptme",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-30",
     "license": "MIT",
     "missing": false,
-    "open_issues": 28,
-    "stars": 4492
+    "open_issues": 118,
+    "stars": 4498
   },
   "openai/codex": {
     "archived": false,
-    "forks": 21611,
+    "forks": 21684,
     "full_name": "openai/codex",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-30",
     "license": "Apache-2.0",
     "missing": false,
-    "open_issues": 28356,
-    "stars": 136197
+    "open_issues": 28988,
+    "stars": 136867
   },
   "openinterpreter/openinterpreter": {
     "archived": false,
-    "forks": 5944,
+    "forks": 5959,
     "full_name": "openinterpreter/openinterpreter",
-    "last_commit": "2026-11-23",
+    "last_commit": "2026-11-28",
     "license": "Apache-2.0",
     "missing": false,
-    "open_issues": 37,
-    "stars": 68950
+    "open_issues": 32,
+    "stars": 69008
   },
   "plandex-ai/plandex": {
     "archived": false,
-    "forks": 1192,
+    "forks": 1193,
     "full_name": "plandex-ai/plandex",
     "last_commit": "2025-10-03",
     "license": "MIT",
     "missing": false,
     "open_issues": 71,
-    "stars": 15929
+    "stars": 15934
   },
   "smallcloudai/refact": {
     "archived": true,
-    "forks": 316,
+    "forks": 317,
     "full_name": "smallcloudai/refact",
     "last_commit": "2026-05-30",
     "license": "BSD-3-Clause",
     "missing": false,
     "open_issues": 2,
-    "stars": 3528
+    "stars": 3529
   },
   "smol-ai/developer": {
     "archived": false,
@@ -296,38 +296,38 @@
     "last_commit": "2023-09-25",
     "license": "MIT",
     "missing": false,
-    "open_issues": 89,
-    "stars": 12165
+    "open_issues": 90,
+    "stars": 12163
   },
   "stackblitz-labs/bolt.diy": {
     "archived": false,
-    "forks": 10622,
+    "forks": 10629,
     "full_name": "stackblitz-labs/bolt.diy",
     "last_commit": "2026-11-21",
     "license": "MIT",
     "missing": false,
-    "open_issues": 3,
-    "stars": 20122
+    "open_issues": 2,
+    "stars": 20161
   },
   "stitionai/devika": {
     "archived": false,
-    "forks": 2559,
+    "forks": 2558,
     "full_name": "stitionai/devika",
     "last_commit": "2025-09-25",
     "license": "MIT",
     "missing": false,
     "open_issues": 202,
-    "stars": 19545
+    "stars": 19547
   },
   "sweepai/sweep": {
     "archived": false,
-    "forks": 465,
+    "forks": 463,
     "full_name": "sweepai/sweep",
     "last_commit": "2025-09-18",
     "license": "Other",
     "missing": false,
     "open_issues": 755,
-    "stars": 7702
+    "stars": 7699
   },
   "voideditor/void": {
     "archived": true,
@@ -337,6 +337,6 @@
     "license": "Apache-2.0",
     "missing": false,
     "open_issues": 304,
-    "stars": 28700
+    "stars": 28696
   }
 }
